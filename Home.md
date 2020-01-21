@@ -1,17 +1,7 @@
 ## Introduction to NodeP
 NodeP is a programming language that is also it's core data structure, this allows for some interesting stuff:
-In the process of compiling / interpreting, programming languages will convert the code into AST - Abstract Syntax Tree.
+In the process of compiling / interpreting, programming languages will convert the code into [AST - Abstract Syntax Tree.](https://en.wikipedia.org/wiki/Abstract_syntax_tree)
 
-```mermaid
-graph TD; 
-If-->Smaller; 
-Smaller-->1
-Smaller-->2
-If-->id1(Print); 
-id1-->a("1 is smaller than 2")
-id2-->b("2 is smaller than 1")
-If-->id2(Print); 
-```
 What NodeP is trying to do, is to give you full control over that syntax tree.
 You can do some very wild things, what you do is really up to your imagination.
 
