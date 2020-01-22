@@ -194,6 +194,18 @@ new text
 </set-node-inner-to-text>
 ```
 ---
+### get-inner-text
+returns the insides of evaluated node as a string
+##### Expected arguments:
+node to evaluate
+##### Return value:
+string of the inside
+###### Example
+```html
+<!-- assuming inner=<X>text</X>  , returns "text"-->
+<get-inner-text><get-varialbe>inner</get-variable></get-inner-text>
+```
+---
 ### set-node-to-text
 
 sets a node {arg1} into a text {arg2}
