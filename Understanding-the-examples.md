@@ -4,4 +4,4 @@ it is highly recommended that you will try to implement your own version of thin
 The examples:
 - [Understanding the REPL](https://github.com/matan1905/NodeP/wiki/Understanding-the-repl)
 - [Understanding todo](https://github.com/matan1905/NodeP/wiki/Understanding-todo)
-- [Understanding packages and extentions](https://github.com/matan1905/NodeP/wiki/Understanding-packages-and-extentions)
+- [Understanding packages and extensions](https://github.com/matan1905/NodeP/wiki/Understanding-packages-and-extensions)
